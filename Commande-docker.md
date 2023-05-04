@@ -18,6 +18,9 @@ docker ps
 `ocker ps -aq`
 ### Force Delete tous les images   
 `docker rm -f $(docker ps -aq)`
+### Entrer dans un existant container
+`docker exec -it ac348d274c41 bash`
+
 
 
 
