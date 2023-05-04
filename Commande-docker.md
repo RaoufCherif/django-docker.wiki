@@ -11,12 +11,13 @@
 ### Renomer une image
 `docker tag 21c65cf41b8d raouf`
 
-```
 docker ps 
-docker ps -a
-docker ps -aq
-docker rm -f $(docker ps -aq)
-```
+### Lister les tous les images
+`docker ps -a`
+### Lister les tous Ids des images  
+`ocker ps -aq`
+### Force Delete tous les images   
+`docker rm -f $(docker ps -aq)`
 
 
 
