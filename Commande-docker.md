@@ -11,7 +11,8 @@
 ### Renomer une image
 `docker tag 21c65cf41b8d raouf`
 
-docker ps 
+### Lister tous les images 
+`docker ps` 
 ### Lister les tous les images
 `docker ps -a`
 ### Lister les tous Ids des images  
