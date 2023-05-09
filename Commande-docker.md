@@ -21,6 +21,8 @@
 `docker rm -f $(docker ps -aq)`
 ### Entrer dans un existant container
 `docker exec -it ac348d274c41 bash`
+### changer docker-compose pour docker compose
+`docker compose' + 'argument'
 
 
 
